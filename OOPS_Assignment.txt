@@ -1,0 +1,6 @@
+Abstraction : Process through which we enclose or hide the behind the scenes working of 
+the methods and function and just showcasing the final or the required results to the user. 
+Inheritance: inheriting the properties and attributes from the parent class into the child and grandchild
+
+Encapsulation : Making the attributes private, personal or public and using the getter for getting th info
+and setter for setting the value of that attribute 
